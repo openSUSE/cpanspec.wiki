@@ -14,7 +14,7 @@ Suppose you want to submit [perl-YAML-PP-Ref](https://build.opensuse.org/package
 
 ## Branch
 
-If you have an account and are logged in, you should see a "Branch package" link. Click that and just go with the default options and click on "Branch".
+If you have an account and are logged in, you should see a "Branch package" link. Click that and just go with the default options and click on "Branch". It will create a project under your `home:username` directory.
 
 ## Metadata
 
