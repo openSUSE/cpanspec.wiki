@@ -40,6 +40,23 @@ Copy the description from the metacpan page, but cut it if it gets too long. Ide
 
 Click "Update".
 
+## Changelog
+
+Add a changelog entry. For a new module this can just contain "Initial submission".
+
+For that, set up [osc](https://github.com/openSUSE/osc) on your machine and checkout the package you just created via branching:
+```
+% osc checkout home:user:branches:...
+% cd home:user:branches:...
+% osc vc
+```
+This will open an editor and prefill the changelog header with the date and your email. Add the text and save. It will create a `.changes` file that you can now add:
+```
+% osc add perl-YAML-PP-Ref.changes
+% osc commit
+```
+The changes file should appear in the Web Interface now.
+
 ## Submit
 
 If all builds are green, it's ready to submit to [devel:languages:perl](https://build.opensuse.org/project/show/devel:languages:perl).
