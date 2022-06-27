@@ -69,6 +69,6 @@ In the navigation, click on "Submit Package".
 
 ## Unsuccessful build
 
-If one of the build says "Unresolvable", you need to submit the mentioned depenmdencies first.
+If one of the build says "Unresolvable", you need to submit the mentioned dependencies first.
 
 If the build says "Failed", look into the log and check if there is already an upstream issue about the failure, or if the module would need additional manual dependencies added, like C libraries, for example.
